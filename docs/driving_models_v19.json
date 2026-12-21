@@ -3155,7 +3155,7 @@
           "artifact": {
             "file_name": "driving_rdf_model_v2_august_11_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-RDF%20Model%20V2%20%28August%2011%2C%202026%29-229/driving_rdf_model_v2_august_11_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-RDF%20Model%20V2%20%28August%2011%2C%202026%29-229/driving_rdf_model_v2_august_11_2026_tinygrad.pkl",
               "sha256": "5574d0817a66ebda2037a1addf4c8fa348bfce357833c82c388b41a0052bc284"
             },
             "chunks": [
@@ -3206,7 +3206,7 @@
           "artifact": {
             "file_name": "driving_terrible_super_fantastic_model_august_12_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Terrible%20Super%20Fantastic%20Model%20%28August%2012%2C%202026%29-231/driving_terrible_super_fantastic_model_august_12_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Terrible%20Super%20Fantastic%20Model%20%28August%2012%2C%202026%29-231/driving_terrible_super_fantastic_model_august_12_2026_tinygrad.pkl",
               "sha256": "6d020818067fc8c3d2794e6247ed377c7299522b5e06f67e3618eaca55a9764b"
             },
             "chunks": [
@@ -3257,7 +3257,7 @@
           "artifact": {
             "file_name": "driving_kumars_vibe_august_14_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Kumars%20Vibe%20%20%28August%2014%2C%202026%29-232/driving_kumars_vibe_august_14_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Kumars%20Vibe%20%20%28August%2014%2C%202026%29-232/driving_kumars_vibe_august_14_2026_tinygrad.pkl",
               "sha256": "d112763b58910ab34a4ff19eaa18f8dbee80c04595512d13e06d19405ff98c2b"
             },
             "chunks": [
@@ -3300,7 +3300,7 @@
           "artifact": {
             "file_name": "driving_falling_phoenix_august_14_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Falling%20Phoenix%20%28August%2014%2C%202026%29-233/driving_falling_phoenix_august_14_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Falling%20Phoenix%20%28August%2014%2C%202026%29-233/driving_falling_phoenix_august_14_2026_tinygrad.pkl",
               "sha256": "98a14361a5f0fb239c47f32e10dd3827aaf443f0e1b0c6d41a0abf1d3b2ce5d2"
             },
             "chunks": [
@@ -3343,7 +3343,7 @@
           "artifact": {
             "file_name": "driving_terrible_super_fantastic_do_over_model_august_15_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Terrible%20super%20fantastic%20do%20over%20model%20%28August%2015%2C%202026%29-235/driving_terrible_super_fantastic_do_over_model_august_15_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled19/model-Terrible%20super%20fantastic%20do%20over%20model%20%28August%2015%2C%202026%29-235/driving_terrible_super_fantastic_do_over_model_august_15_2026_tinygrad.pkl",
               "sha256": "107dfb674d32f2e3e09128c662d8419798c40be290a04ad57dfa8c6db36fb603"
             },
             "chunks": [

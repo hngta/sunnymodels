@@ -20,7 +20,7 @@
           "artifact": {
             "file_name": "driving_lav2_january_24_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-LAv2%20%28January%2024%2C%202024%29-397/driving_lav2_january_24_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-LAv2%20%28January%2024%2C%202024%29-397/driving_lav2_january_24_2024_tinygrad.pkl",
               "sha256": "263247758d5fce0cf85c1ad748e0371831ca7822df02ab74e8a3e20bf00c2777"
             },
             "chunks": [
@@ -55,7 +55,7 @@
           "artifact": {
             "file_name": "driving_certified_herbalist_v2_february_19_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Certified%20Herbalist%20v2%20%28February%2019%2C%202024%29-398/driving_certified_herbalist_v2_february_19_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Certified%20Herbalist%20v2%20%28February%2019%2C%202024%29-398/driving_certified_herbalist_v2_february_19_2024_tinygrad.pkl",
               "sha256": "040d552bb8d28e8e78d06872e71d18b597cf41581d8e0b0b7644ad9481501c94"
             },
             "chunks": [
@@ -91,7 +91,7 @@
           "artifact": {
             "file_name": "driving_recertified_herbalist_march_01_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Recertified%20Herbalist%20%28March%2001%2C%202024%29-399/driving_recertified_herbalist_march_01_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Recertified%20Herbalist%20%28March%2001%2C%202024%29-399/driving_recertified_herbalist_march_01_2024_tinygrad.pkl",
               "sha256": "8dfdca057f6fc1178c7c73c738c81431d1caf11a1b80dc4d5a9d76dad6aa81ec"
             },
             "chunks": [
@@ -127,7 +127,7 @@
           "artifact": {
             "file_name": "driving_duck_amigo_march_18_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Duck%20Amigo%20%28March%2018%2C%202024%29-400/driving_duck_amigo_march_18_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Duck%20Amigo%20%28March%2018%2C%202024%29-400/driving_duck_amigo_march_18_2024_tinygrad.pkl",
               "sha256": "46b238d0123745ca4bcc9a22b47bc5b8d89d7c8f3eadd5e3694112e4e4c17a82"
             },
             "chunks": [
@@ -163,7 +163,7 @@
           "artifact": {
             "file_name": "driving_wd40_april_09_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-WD40%20%28April%2009%2C%202024%29-401/driving_wd40_april_09_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-WD40%20%28April%2009%2C%202024%29-401/driving_wd40_april_09_2024_tinygrad.pkl",
               "sha256": "87ccc1523a673ecd569f488cdc8cea6cbef8201c34996a6089d13d8f6b05b0c9"
             },
             "chunks": [
@@ -199,7 +199,7 @@
           "artifact": {
             "file_name": "driving_north_dakota_v2_april_29_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-North%20Dakota%20v2%20%28April%2029%2C%202024%29-402/driving_north_dakota_v2_april_29_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-North%20Dakota%20v2%20%28April%2029%2C%202024%29-402/driving_north_dakota_v2_april_29_2024_tinygrad.pkl",
               "sha256": "3808b445d33baed17e5c96890e7d51487f67faef15b5191929b035a1a2b414c0"
             },
             "chunks": [
@@ -235,7 +235,7 @@
           "artifact": {
             "file_name": "driving_notre_dame_july_01_2024_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Notre%20Dame%20%28July%2001%2C%202024%29-403/driving_notre_dame_july_01_2024_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Notre%20Dame%20%28July%2001%2C%202024%29-403/driving_notre_dame_july_01_2024_tinygrad.pkl",
               "sha256": "d244ef56088fc5f12ff8cbf40d12f669cfd3e9ecd0d7cfe1f910a62d0ad9e83b"
             },
             "chunks": [
@@ -2860,7 +2860,7 @@
           "artifact": {
             "file_name": "driving_op_model_16_deep_june_03_2026_june_03_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-OP%20Model%2016%20Deep%20%28June%2003%2C%202026%29%20%28June%2003%2C%202026%29-370/driving_op_model_16_deep_june_03_2026_june_03_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-OP%20Model%2016%20Deep%20%28June%2003%2C%202026%29%20%28June%2003%2C%202026%29-370/driving_op_model_16_deep_june_03_2026_june_03_2026_tinygrad.pkl",
               "sha256": "3da22811b5c605a372754fe5e35ff7cde106a936a89710ca1fe7f66cae45629a"
             },
             "chunks": [
@@ -2900,7 +2900,7 @@
           "artifact": {
             "file_name": "driving_michael_rl_v2_july_18_2026_july_18_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Michael%20RL%20V2%20%28July%2018%2C%202026%29%20%28July%2018%2C%202026%29-371/driving_michael_rl_v2_july_18_2026_july_18_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Michael%20RL%20V2%20%28July%2018%2C%202026%29%20%28July%2018%2C%202026%29-371/driving_michael_rl_v2_july_18_2026_july_18_2026_tinygrad.pkl",
               "sha256": "50321da6563febf862e3d795b6fb54b362ac95a64db62caf3b3a7de64692708d"
             },
             "chunks": [
@@ -2940,7 +2940,7 @@
           "artifact": {
             "file_name": "driving_rebel_legion_model_july_22_2026_july_22_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Rebel%20Legion%20Model%20%28July%2022%2C%202026%29%20%28July%2022%2C%202026%29-372/driving_rebel_legion_model_july_22_2026_july_22_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Rebel%20Legion%20Model%20%28July%2022%2C%202026%29%20%28July%2022%2C%202026%29-372/driving_rebel_legion_model_july_22_2026_july_22_2026_tinygrad.pkl",
               "sha256": "bf513a5a190259bc2188b84bf794b2ab8c85cdd6e7502065a7cad4599e856c54"
             },
             "chunks": [
@@ -2980,7 +2980,7 @@
           "artifact": {
             "file_name": "driving_get_your_hopes_up_model_july_25_2026_july_25_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Get%20Your%20Hopes%20Up%20Model%20%28July%2025%2C%202026%29%20%28July%2025%2C%202026%29-373/driving_get_your_hopes_up_model_july_25_2026_july_25_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Get%20Your%20Hopes%20Up%20Model%20%28July%2025%2C%202026%29%20%28July%2025%2C%202026%29-373/driving_get_your_hopes_up_model_july_25_2026_july_25_2026_tinygrad.pkl",
               "sha256": "bb7b02e0dfa4345b5ab559b2690ccce9d7fd5cd649ec743cc8eec5f685fcb8d8"
             },
             "chunks": [
@@ -3020,7 +3020,7 @@
           "artifact": {
             "file_name": "driving_rebellious_hope_model_july_27_2026_july_27_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Rebellious%20Hope%20Model%20%28July%2027%2C%202026%29%20%28July%2027%2C%202026%29-374/driving_rebellious_hope_model_july_27_2026_july_27_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Rebellious%20Hope%20Model%20%28July%2027%2C%202026%29%20%28July%2027%2C%202026%29-374/driving_rebellious_hope_model_july_27_2026_july_27_2026_tinygrad.pkl",
               "sha256": "97428d98ad6d10e19b2daba8c877e02121a79697f3ca6efa94b4890fe1e24faa"
             },
             "chunks": [
@@ -3060,7 +3060,7 @@
           "artifact": {
             "file_name": "driving_rdf_model_august_05_2026_august_05_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-RDF%20Model%20%28August%2005%2C%202026%29%20%28August%2005%2C%202026%29-375/driving_rdf_model_august_05_2026_august_05_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-RDF%20Model%20%28August%2005%2C%202026%29%20%28August%2005%2C%202026%29-375/driving_rdf_model_august_05_2026_august_05_2026_tinygrad.pkl",
               "sha256": "1ebb2ae974612a66a086570ef0876692464e0fbfdbbc211339d87f0b691cc2b9"
             },
             "chunks": [
@@ -3100,7 +3100,7 @@
           "artifact": {
             "file_name": "driving_rdf_model_v2_august_11_2026_august_11_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-RDF%20Model%20V2%20%28August%2011%2C%202026%29%20%28August%2011%2C%202026%29-376/driving_rdf_model_v2_august_11_2026_august_11_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-RDF%20Model%20V2%20%28August%2011%2C%202026%29%20%28August%2011%2C%202026%29-376/driving_rdf_model_v2_august_11_2026_august_11_2026_tinygrad.pkl",
               "sha256": "46521c8aef817e9b16beb5fb4ce4c323ca280493a7cd70ab62eecd8f85968223"
             },
             "chunks": [
@@ -3140,7 +3140,7 @@
           "artifact": {
             "file_name": "driving_terrible_super_fantastic_model_august_12_2026_august_12_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Terrible%20Super%20Fantastic%20Model%20%20%28August%2012%2C%202026%29%20%28August%2012%2C%202026%29-377/driving_terrible_super_fantastic_model_august_12_2026_august_12_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Terrible%20Super%20Fantastic%20Model%20%20%28August%2012%2C%202026%29%20%28August%2012%2C%202026%29-377/driving_terrible_super_fantastic_model_august_12_2026_august_12_2026_tinygrad.pkl",
               "sha256": "f858afb2a46a696da21d888960f288b54c53ed015c1e74a5b8742b8483885739"
             },
             "chunks": [
@@ -3180,7 +3180,7 @@
           "artifact": {
             "file_name": "driving_kumars_vibe_august_14_2026_august_14_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Kumars%20Vibe%20%20%28August%2014%2C%202026%29%20%28August%2014%2C%202026%29-378/driving_kumars_vibe_august_14_2026_august_14_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Kumars%20Vibe%20%20%28August%2014%2C%202026%29%20%28August%2014%2C%202026%29-378/driving_kumars_vibe_august_14_2026_august_14_2026_tinygrad.pkl",
               "sha256": "dbe556b085b13ccd9a265c84f167a7d36e9002c4304d2a15e2ad85abe702ef95"
             },
             "chunks": [
@@ -3216,7 +3216,7 @@
           "artifact": {
             "file_name": "driving_falling_phoenix_august_14_2026_august_14_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Falling%20Phoenix%20%28August%2014%2C%202026%29%20%28August%2014%2C%202026%29-379/driving_falling_phoenix_august_14_2026_august_14_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Falling%20Phoenix%20%28August%2014%2C%202026%29%20%28August%2014%2C%202026%29-379/driving_falling_phoenix_august_14_2026_august_14_2026_tinygrad.pkl",
               "sha256": "4537b4de6dbc37a6604d6fdc8c1ad3895eb630bf22b1bc020d4715fd9c4d3698"
             },
             "chunks": [
@@ -3252,7 +3252,7 @@
           "artifact": {
             "file_name": "driving_terrible_super_fantastic_do_over_model_august_15_2026_august_15_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Terrible%20Super%20Fantastic%20Do%20Over%20Model%20%28August%2015%2C%202026%29%20%28August%2015%2C%202026%29-380/driving_terrible_super_fantastic_do_over_model_august_15_2026_august_15_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled22/model-Terrible%20Super%20Fantastic%20Do%20Over%20Model%20%28August%2015%2C%202026%29%20%28August%2015%2C%202026%29-380/driving_terrible_super_fantastic_do_over_model_august_15_2026_august_15_2026_tinygrad.pkl",
               "sha256": "92d06467e4de97c40ffdc366e385a4f5897f36fc8ea632bd9bed113a3083fea8"
             },
             "chunks": [

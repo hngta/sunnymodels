@@ -1565,7 +1565,7 @@
           "artifact": {
             "file_name": "driving_etcw_driving_big_november_21_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-ETCW%20Driving%20Big%20%28November%2021%2C%202026%29-948/driving_etcw_driving_big_november_21_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-ETCW%20Driving%20Big%20%28November%2021%2C%202026%29-948/driving_etcw_driving_big_november_21_2026_tinygrad.pkl",
               "sha256": "09355f2c6cabf64c7495009c3226df60a7b27f5e87840926f08e7aed37acc7c7"
             }
           }
@@ -1696,7 +1696,7 @@
           "artifact": {
             "file_name": "driving_impala_model_big_december_08_2026_tinygrad.pkl",
             "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-Impala%20Model%20Big%20%28December%2008%2C%202026%29-947/driving_impala_model_big_december_08_2026_tinygrad.pkl",
+              "url": "https://hf-mirror.com/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-Impala%20Model%20Big%20%28December%2008%2C%202026%29-947/driving_impala_model_big_december_08_2026_tinygrad.pkl",
               "sha256": "bbb85e3d0201a8f9e94d9d87e5fc592721152ba867f05c5e92a59916e9d562ec"
             }
           }
